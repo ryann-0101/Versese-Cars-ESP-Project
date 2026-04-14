@@ -1,0 +1,126 @@
+Name: name
+ID number: 0000000
+Total value of sales: £250
+Commission earned: £12.5
+Bonus earned: £0
+Date: 2026-02-24
+##################
+Name: a
+ID number: 12345678
+Total value of sales: £123
+Commission earned: £6.15
+Bonus earned: £500
+Date: 2026-02-24
+##################
+Name: A
+ID number: 12345678
+Total value of sales: £400
+Commission earned: £20.0
+Bonus earned: £0
+Date: 2026-02-24
+##################
+Name: a
+ID number: 12345678
+Total value of sales: £100600
+Commission earned: £5030.0
+Bonus earned: £500
+Date: 2026-02-24
+##################
+Name: R
+ID number: 12345678
+Total value of sales: £130600
+Commission earned: £6530.0
+Bonus earned: £500
+Date: 2026-02-24
+##################
+Name: G
+ID number: 12345678
+Total value of sales: £136000
+Commission earned: £6800.0
+Bonus earned: £54900.0
+Date: 2026-02-24
+##################
+Name: g
+ID number: 12345678
+Total value of sales: £200
+Commission earned: £10.0
+Bonus earned: £0
+Date: 2026-02-24
+##################
+Name: a
+ID number: 12345678
+Total value of sales: £100
+Commission earned: £5.0
+Bonus earned: £0
+Date: 2026-02-24
+##################
+Name: Alan
+ID number: 12345678
+Total value of sales: £100
+Commission earned: £5.0
+Bonus earned: £0
+Date: 2026-02-24
+##################
+Name: name
+ID number: 12345678
+Total value of sales: £136000
+Commission earned: £6800.0
+Bonus earned: £5940.0
+Date: 2026-02-26
+##################
+Name: RYAN
+ID number: 00000000
+Total value of sales: £-1
+Commission earned: £-0.05
+Bonus earned: £0
+Date: 2026-03-03
+##################
+Name: name
+ID number: 12345678
+Total value of sales: £700
+Commission earned: £35.0
+Bonus earned: £0
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £1600
+Commission earned: £80.0
+Bonus earned: £500
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £13715
+Commission earned: £685.75
+Bonus earned: £500
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £156338
+Commission earned: £7816.900000000001
+Bonus earned: £6753.52
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £134000
+Commission earned: £6700.0
+Bonus earned: £0
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £134000
+Commission earned: £6700.0
+Bonus earned: £500
+Date: 2026-03-05
+##################
+Name: NAME
+ID number: 12345678
+Total value of sales: £136000
+Commission earned: £6800.0
+Bonus earned: £5940.0
+Date: 2026-03-05
+##################
